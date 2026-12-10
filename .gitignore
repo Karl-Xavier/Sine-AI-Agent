@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Secrets & API Keys
+.env
+.env.*
+
+# Datasets & Local Vector Stores
+data/
+dataset/
+datasets/
+chroma_db/
+faiss_index/
+*.sqlite3
+
+# Jupyter Notebooks Checkpoints (if using notebooks)
+.ipynb_checkpoints/
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
